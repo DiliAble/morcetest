@@ -57,7 +57,7 @@
 
     // Bazani kuzatish
     database.ref('results').on('value', (snapshot) => {
-        tableBody.innerHTML = "";
+        tableBody.innerHTML = "https://morcetest-default-rtdb.firebaseio.com";
         const data = snapshot.val();
         
         if(!data) {
